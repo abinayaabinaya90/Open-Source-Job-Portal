@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OpenHire | Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>OpenHire</h2>
+  <nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('jobs')">Jobs</button>
+    <button onclick="showPage('profile')">Profile</button>
+    <button onclick="showPage('admin')">Admin</button>
+    <button onclick="showPage('contact')">Contact</button>
+  </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="page active" id="home">
+  <h1>Find Your Dream Job</h1>
+  <p>Open-source job portal by Abi</p>
+  <button class="primary" onclick="showPage('jobs')">Browse Jobs</button>
+</section>
+
+<!-- JOBS -->
+
+<section class="page" id="jobs">
+  <button class="back" onclick="goBack()">← Back</button>
+  <h2>Job Listings</h2>
+
+  <div class="grid">
+
+```
+<div class="card"><h3>Frontend Developer</h3><p>Infosys | Remote</p><button onclick="applyJob('Frontend Developer')">Apply</button></div>
+<div class="card"><h3>Backend Developer</h3><p>TCS | Chennai</p><button onclick="applyJob('Backend Developer')">Apply</button></div>
+<div class="card"><h3>Java Developer</h3><p>Wipro | Bangalore</p><button onclick="applyJob('Java Developer')">Apply</button></div>
+<div class="card"><h3>Python Developer</h3><p>Zoho | Remote</p><button onclick="applyJob('Python Developer')">Apply</button></div>
+<div class="card"><h3>UI/UX Designer</h3><p>Google | Bangalore</p><button onclick="applyJob('UI/UX Designer')">Apply</button></div>
+
+<div class="card"><h3>Data Analyst</h3><p>Amazon | Hyderabad</p><button onclick="applyJob('Data Analyst')">Apply</button></div>
+<div class="card"><h3>Full Stack Developer</h3><p>Accenture | Pune</p><button onclick="applyJob('Full Stack Developer')">Apply</button></div>
+<div class="card"><h3>Mobile App Developer</h3><p>Flipkart | Remote</p><button onclick="applyJob('Mobile App Developer')">Apply</button></div>
+<div class="card"><h3>Cloud Engineer</h3><p>IBM | Bangalore</p><button onclick="applyJob('Cloud Engineer')">Apply</button></div>
+<div class="card"><h3>DevOps Engineer</h3><p>HCL | Noida</p><button onclick="applyJob('DevOps Engineer')">Apply</button></div>
+
+<div class="card"><h3>Digital Marketing Executive</h3><p>Byju’s | Remote</p><button onclick="applyJob('Digital Marketing Executive')">Apply</button></div>
+<div class="card"><h3>HR Recruiter</h3><p>Capgemini | Chennai</p><button onclick="applyJob('HR Recruiter')">Apply</button></div>
+<div class="card"><h3>Business Analyst</h3><p>Deloitte | Hyderabad</p><button onclick="applyJob('Business Analyst')">Apply</button></div>
+<div class="card"><h3>Software Tester</h3><p>CTS | Bangalore</p><button onclick="applyJob('Software Tester')">Apply</button></div>
+<div class="card"><h3>Intern – Web Development</h3><p>Startup | Remote</p><button onclick="applyJob('Intern – Web Development')">Apply</button></div>
+```
+
+  </div>
+</section>
+
+<!-- PROFILE -->
+
+<section class="page" id="profile">
+  <button class="back" onclick="goBack()">← Back</button>
+  <h2>My Profile</h2>
+
+  <div class="profile-card">
+    <h3>Abi</h3>
+    <p>Aspiring Web Developer</p>
+    <p>Skills: HTML, CSS, JavaScript</p>
+  </div>
+
+  <h3>Applied Jobs</h3>
+  <div id="appliedJobs"></div>
+</section>
+
+<!-- ADMIN -->
+
+<section class="page" id="admin">
+  <button class="back" onclick="goBack()">← Back</button>
+  <h2>Admin Dashboard</h2>
+
+  <h3>Job Applications</h3>
+  <div id="applications"></div>
+
+  <h3>Contact Messages</h3>
+  <div id="contactList"></div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="page" id="contact">
+  <button class="back" onclick="goBack()">← Back</button>
+  <h2>Contact Us</h2>
+
+  <input id="cname" placeholder="Name">
+  <input id="cemail" placeholder="Email">
+  <textarea id="cmsg" placeholder="Message"></textarea>
+  <button class="primary" onclick="submitContact()">Submit</button>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
